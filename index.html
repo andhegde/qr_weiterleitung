@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Link öffnen</title>
+    <!-- Tailwind CSS laden, um die Seite ansprechend zu gestalten -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Verwendung der Inter-Schriftart */
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7;
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+
+    <!-- Hauptcontainer für die Weiterleitungsinformationen -->
+    <div class="bg-white p-8 sm:p-12 rounded-xl shadow-2xl max-w-lg w-full text-center border-t-4 border-green-500">
+        <!-- Icon (SVG) - Symbol für externen Link -->
+        <svg class="mx-auto h-12 w-12 text-green-500 mb-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+        </svg>
+        <h1 class="text-2xl font-bold text-gray-800 mb-4">Link-Bestätigung</h1>
+        <p class="text-gray-600 mb-8">
+            Bitte klicken Sie auf den Button, um zu der freigegebenen Gemini-Seite zu gelangen.
+        </p>
+
+        <!-- Button zum Weiterleiten (Muss geklickt werden) -->
+        <a href="https://gemini.google.com/share/9d9a0114c990"
+           target="_blank" 
+           class="inline-flex items-center justify-center px-8 py-4 border border-transparent text-lg font-semibold rounded-lg shadow-md text-white bg-green-600 hover:bg-green-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-green-500 transition duration-150 ease-in-out transform hover:scale-[1.02]">
+            Link jetzt öffnen
+        </a>
+
+        <p class="mt-8 text-xs text-gray-400">
+            Ziel-URL: https://gemini.google.com/share/9d9a0114c990
+        </p>
+    </div>
+</body>
+</html>
